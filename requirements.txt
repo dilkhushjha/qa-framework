@@ -1,0 +1,7 @@
+selenium>=4.20.0
+pytest>=8.0.0
+pytest-html>=4.1.0
+# healbot-sdk is loaded automatically via conftest.py path discovery.
+# If you prefer pip install, run: pip install -e path/to/v7/backend/sdk
+
+HEALBOT_API_KEY = "hb_live_7vVzE3zMJ8Nlp0bB565RVe8FcsEVZ6Zx"
